@@ -1,0 +1,5 @@
+cd ruta/de/tu/proyecto
+git status
+git add nombre-del-archivo
+git add .
+git commit -m "Descripción clara de los cambios"
